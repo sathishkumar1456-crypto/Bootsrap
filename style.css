@@ -1,0 +1,108 @@
+#pricing {
+     display: grid;
+     padding: 3.5rem;
+     /* border: 1px solid green; */
+   text-align: center;
+   }
+   .row {
+    margin-top: 2px;
+    border: 1px solid green;
+   text-align: center;
+   border-radius: 2px;
+     border: 5px;  
+   }
+   .panel-footer:hover{
+    transform: translateY(-10px);
+     border-radius: 2px;
+     color: aqua;
+          }
+          /* Service Design */
+          .title{
+        color: aqua;   
+        padding: 6rem; 
+        }
+       .card-img-overlay{
+        display: flex;
+        background-size: cover;
+        
+           
+       }
+       h1.title {
+        color: rgb(241, 187, 7);
+        padding: 6rem;
+       }
+       
+       .panel-heading img{
+       border: 2px;
+        width: 200px;
+        height: 200px;
+             /* align-items: center; */
+       }
+       /* Contact Form Design */
+       form{
+        padding: 3rem;
+        background-image: url(https://static.vecteezy.com/system/resources/thumbnails/049/855/296/small/nature-background-high-resolution-wallpaper-for-a-serene-and-stunning-view-photo.jpg);
+        background-size: cover;
+      background-repeat: no-repeat;
+      
+       }
+       .form-group button{
+        border: 2px solid yellow;
+        border-radius: 2px;
+        color: aqua;
+       }
+       /* Home page */
+       .navbar-brand {
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLWDE8vuIgWYuBGkDFQovCGpJhe3YNrlvzZQ&s);
+        background-size: cover;
+        background-repeat: no-repeat;
+        
+       
+       }
+         .container-fluid a:hover{
+          color: rgb(224, 186, 13);
+        }
+        .container-fluid a{
+          color: chartreuse;
+        }
+       .navbar-nav .nav-link:hover{
+          color: aqua;
+        }
+        .Hero_bg_img{
+          background-image: url(https://lh7-rt.googleusercontent.com/docsz/AD_4nXcwI_fK1Mtwz9A2hJPdQtTRUa-MnNQgpxF3px5feccPSO8vzoc2hLC0o_ZGIpkc4rN2JEkw92AlVFHq4B0ohHosLdp0v18eWHhuwFgYoyWEi004hb6WSNoAhZ5qeItZx8SceqkE?key=MEd1rgfvhrmIcqYCByVfzU_3);
+          background-size: cover;
+          background-repeat: no-repeat;
+        }
+       .Hero_bg_img h1{
+        text-align: center;
+        color: aqua;
+       padding: 5rem;
+       }
+       .Hero_bg_img .vision{
+        color: burlywood;
+       }
+      #train{
+        display: grid;
+      
+        margin: auto;
+        gap: 2px;
+      }
+      /* navbar  */
+      nav{
+        background-color: aqua;
+      }
+        .text-center{
+          background-image: url(https://static.vecteezy.com/system/resources/thumbnails/047/021/572/small/modern-fitness-hall-interior-with-equipment-fitness-concept-3d-rendering-photo.jpeg);
+          background-size: cover;
+          background-repeat: no-repeat;
+        }
+        /* footer  */
+        footer{
+          text-align: center;
+          /* border: 2px solid rgb(138, 194, 226); */
+          /* background-image: url(https://static.vecteezy.com/system/resources/thumbnails/013/380/238/small/white-snow-background-free-vector.jpg);
+          background-repeat: no-repeat;
+          background-size: cover;
+          border-radius: 2px; */
+          padding: 2.5px;
+        }
